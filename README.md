@@ -2,13 +2,16 @@
 language: en
 pipeline_tag: zero-shot-classification
 tags:
-- microsoft/deberta-v3-small
+- transformers
 datasets:
-- multi_nli
-- snli
+- nyu-mll/multi_nli
+- stanfordnlp/snli
 metrics:
 - accuracy
 license: apache-2.0
+base_model:
+- microsoft/deberta-v3-small
+library_name: sentence-transformers
 ---
 
 # Cross-Encoder for Natural Language Inference
