@@ -1,4 +1,5 @@
 {
+  "_name_or_path": "microsoft/deberta-v3-small",
   "architectures": [
     "DebertaV2ForSequenceClassification"
   ],
@@ -19,7 +20,6 @@
     "neutral": 2
   },
   "layer_norm_eps": 1e-07,
-  "legacy": true,
   "max_position_embeddings": 512,
   "max_relative_positions": -1,
   "model_type": "deberta-v2",
@@ -37,13 +37,9 @@
   "position_biased_input": false,
   "position_buckets": 256,
   "relative_attention": true,
-  "sentence_transformers": {
-    "activation_fn": "torch.nn.modules.linear.Identity",
-    "version": "4.1.0.dev0"
-  },
   "share_att_key": true,
   "torch_dtype": "float32",
-  "transformers_version": "4.52.0.dev0",
+  "transformers_version": "4.11.3",
   "type_vocab_size": 0,
   "vocab_size": 128100
 }
